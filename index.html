@@ -1,203 +1,1581 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="dark scroll-smooth">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kalyani Nemade | Data Analyst & AI Engineer</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kalyani Nemade | Data Analyst | Python, SQL, Power BI & GenAI</title>
+  <meta name="description" content="Kalyani Nemade is a Data Analyst specializing in Python, SQL, R, ETL pipelines, Power BI, Streamlit and GenAI, building automated analytics solutions and actionable business insights.">
+  <meta name="keywords" content="Data Analyst, Data Analyst Pune, Python Data Analyst, SQL Data Analyst, Power BI Analyst, R Data Analyst, ETL Developer, Analytics Engineer, GenAI Data Analyst, Business Intelligence, Data Analytics Portfolio, Python SQL Power BI, Data Analytics Intern">
+  <meta name="author" content="Kalyani Gajanan Nemade">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="Kalyani Nemade | Data Analyst Portfolio">
+  <meta property="og:description" content="Turning Data Into Decisions. Building Analytics That Scale. Specialized in Python, SQL, R, ETL, Power BI & GenAI.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://github.com/kalyaninemadework-pixel">
+
+  <!-- Tailwind CSS & Fonts -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#f0f7ff',
+              100: '#e0effe',
+              500: '#0284c7',
+              600: '#0369a1',
+              700: '#075985',
+              800: '#0c4a6e',
+              900: '#0a3663',
+              950: '#031b33'
+            },
+            accent: {
+              cyan: '#06b6d4',
+              emerald: '#10b981',
+              amber: '#f59e0b',
+              violet: '#8b5cf6'
+            },
+            darkbg: {
+              900: '#0b0f17',
+              800: '#111827',
+              700: '#1e293b'
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace']
+          }
+        }
+      }
+    }
+  </script>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Chart.js for Live Interactive Analytics Preview -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .code-font {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    /* Grid background */
+    .bg-grid-pattern {
+      background-size: 32px 32px;
+      background-image: linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                        linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    }
+    .light .bg-grid-pattern {
+      background-image: linear-gradient(to right, rgba(0, 0, 0, 0.04) 1px, transparent 1px),
+                        linear-gradient(to bottom, rgba(0, 0, 0, 0.04) 1px, transparent 1px);
+    }
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0b0f17;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1e293b;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #0284c7;
+    }
+    .glow-cyan {
+      box-shadow: 0 0 25px -5px rgba(6, 182, 212, 0.25);
+    }
+  </style>
 </head>
-<body>
 
-    <!-- Background particles canvas -->
-    <canvas id="particles-canvas"></canvas>
+<body class="bg-darkbg-900 text-slate-100 transition-colors duration-300 antialiased selection:bg-cyan-500 selection:text-white">
 
-    <!-- Navigation -->
-    <nav>
-        <div class="logo">KN.</div>
-        <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#skills">Skills</a></li>
-        </ul>
-    </nav>
-
-    <!-- Hero Section -->
-    <header id="hero" class="fade-in">
-        <div class="hero-content">
-            <h1 class="glitch" data-text="Kalyani Gajanan Nemade">Kalyani Gajanan Nemade</h1>
-            <h2 class="subtitle">Data Analyst <span class="accent">|</span> Python & SQL <span class="accent">|</span> Aspiring Data Engineer</h2>
-            <p class="tagline">Transforming raw data into actionable intelligence and autonomous AI solutions.</p>
-            <div class="social-links">
-                <a href="https://linkedin.com/in/kalyani-nemade-work" target="_blank"><i class="fab fa-linkedin-in"></i></a>
-                <a href="https://github.com/kalyaninemadework-pixel" target="_blank"><i class="fab fa-github"></i></a>
-                <a href="mailto:kalyani.nemade.work@gmail.com"><i class="fas fa-envelope"></i></a>
-            </div>
-            <a href="#projects" class="btn primary-btn">View My Work <i class="fas fa-arrow-down"></i></a>
+  <!-- ========================================================================= -->
+  <!-- 1. NAVIGATION BAR -->
+  <!-- ========================================================================= -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-darkbg-900/80 dark:bg-darkbg-900/80 backdrop-blur-md border-b border-slate-800/80 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      
+      <!-- Brand Logo -->
+      <a href="#hero" class="flex items-center space-x-3 group">
+        <div class="w-9 h-9 rounded-lg bg-gradient-to-tr from-brand-700 to-cyan-500 flex items-center justify-center text-white font-mono font-bold text-base shadow-md group-hover:scale-105 transition-transform">
+          KN
         </div>
-    </header>
-
-    <!-- About Section -->
-    <section id="about" class="section fade-in">
-        <h2 class="section-title">Professional Summary</h2>
-        <div class="glass-card about-card">
-            <p>Data Analyst with hands-on experience building ETL pipelines, SQL analytics, and interactive dashboards, plus backend project work in FastAPI and GenAI integration. Quick learner with a strong foundation in Python and data pipeline design, looking to grow into a Data Engineering role.</p>
+        <div>
+          <span class="font-bold tracking-tight text-white dark:text-white text-base">Kalyani Nemade</span>
+          <span class="hidden sm:inline-block text-xs text-cyan-400 font-mono ml-2 px-2 py-0.5 rounded bg-cyan-950/60 border border-cyan-800/40">Data Analyst</span>
         </div>
-    </section>
+      </a>
 
-    <!-- Experience Section -->
-    <section id="experience" class="section fade-in">
-        <h2 class="section-title">Experience</h2>
-        <div class="timeline">
-            <div class="glass-card timeline-item">
-                <div class="timeline-date">July 2026 – Present</div>
-                <h3>Data Analyst Intern</h3>
-                <h4>Unified Mentor Pvt. Ltd.</h4>
-                <ul>
-                    <li>Building automated data extraction and cleaning pipelines with Pandas, cutting manual data-checking effort on incoming datasets.</li>
-                    <li>Writing SQL analytics queries to surface business-relevant trends for the team.</li>
-                    <li>Developing interactive dashboards using Streamlit and Plotly for real-time KPI monitoring.</li>
-                </ul>
-            </div>
-            <div class="glass-card timeline-item">
-                <div class="timeline-date">June 2025 – July 2025</div>
-                <h3>Python Development Trainee</h3>
-                <h4>iBase Electrosoft</h4>
-                <ul>
-                    <li>Contributed to production database schema optimization, helping reduce data anomalies during a performance-tuning effort.</li>
-                    <li>Built FastAPI data-ingestion endpoints handling concurrent requests as part of a small team project.</li>
-                    <li>Implemented AsyncIO-based concurrent processing to improve API response times.</li>
-                </ul>
-            </div>
-        </div>
-    </section>
+      <!-- Desktop Nav Links -->
+      <nav class="hidden md:flex items-center space-x-1 lg:space-x-2 text-sm font-medium text-slate-300">
+        <a href="#about" class="px-3 py-1.5 rounded-md hover:text-cyan-400 hover:bg-slate-800/60 transition-colors">About</a>
+        <a href="#skills" class="px-3 py-1.5 rounded-md hover:text-cyan-400 hover:bg-slate-800/60 transition-colors">Skills</a>
+        <a href="#experience" class="px-3 py-1.5 rounded-md hover:text-cyan-400 hover:bg-slate-800/60 transition-colors">Experience</a>
+        <a href="#projects" class="px-3 py-1.5 rounded-md hover:text-cyan-400 hover:bg-slate-800/60 transition-colors">Projects</a>
+        <a href="#process" class="px-3 py-1.5 rounded-md hover:text-cyan-400 hover:bg-slate-800/60 transition-colors">Process</a>
+        <a href="#proof-of-work" class="px-3 py-1.5 rounded-md hover:text-cyan-400 hover:bg-slate-800/60 transition-colors">GitHub</a>
+        <a href="#contact" class="px-3 py-1.5 rounded-md hover:text-cyan-400 hover:bg-slate-800/60 transition-colors">Contact</a>
+      </nav>
 
-    <!-- Projects Section -->
-    <section id="projects" class="section fade-in">
-        <h2 class="section-title">Featured Projects</h2>
-        <div class="projects-grid">
+      <!-- Right Actions: Theme Toggle & Resume CTA -->
+      <div class="flex items-center space-x-3">
+        <!-- Theme Switcher -->
+        <button id="theme-toggle" class="p-2 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800/80 transition-colors" aria-label="Toggle Theme">
+          <i data-lucide="sun" id="theme-sun" class="w-4 h-4 hidden"></i>
+          <i data-lucide="moon" id="theme-moon" class="w-4 h-4"></i>
+        </button>
+
+        <!-- Resume Action Buttons -->
+        <button onclick="openResumeModal()" class="hidden sm:inline-flex items-center space-x-2 px-3 py-1.5 rounded-lg border border-slate-700 hover:border-cyan-500/80 text-slate-300 hover:text-white text-xs font-semibold transition-all">
+          <i data-lucide="eye" class="w-3.5 h-3.5 text-cyan-400"></i>
+          <span>View Resume</span>
+        </button>
+
+        <a href="Kalyani_Nemade_Resume.docx" download class="hidden sm:inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-lg bg-gradient-to-r from-brand-700 to-cyan-600 hover:from-brand-600 hover:to-cyan-500 text-white text-xs font-semibold shadow-sm transition-all">
+          <i data-lucide="file-down" class="w-3.5 h-3.5"></i>
+          <span>Download</span>
+        </a>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="mobile-menu-btn" class="md:hidden p-2 text-slate-400 hover:text-white hover:bg-slate-800 rounded-lg" aria-label="Open Menu">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden px-4 pt-2 pb-6 border-b border-slate-800 bg-darkbg-900/95">
+      <div class="flex flex-col space-y-2 text-sm font-medium">
+        <a href="#about" class="mobile-link px-3 py-2 rounded-md hover:bg-slate-800 text-slate-200">About</a>
+        <a href="#skills" class="mobile-link px-3 py-2 rounded-md hover:bg-slate-800 text-slate-200">Skills</a>
+        <a href="#experience" class="mobile-link px-3 py-2 rounded-md hover:bg-slate-800 text-slate-200">Experience</a>
+        <a href="#projects" class="mobile-link px-3 py-2 rounded-md hover:bg-slate-800 text-slate-200">Projects</a>
+        <a href="#process" class="mobile-link px-3 py-2 rounded-md hover:bg-slate-800 text-slate-200">Process</a>
+        <a href="#proof-of-work" class="mobile-link px-3 py-2 rounded-md hover:bg-slate-800 text-slate-200">GitHub Proof</a>
+        <a href="#contact" class="mobile-link px-3 py-2 rounded-md hover:bg-slate-800 text-slate-200">Contact</a>
+        <a href="../Kalyani_Nemade_Updated_Resume.docx" download class="inline-flex items-center justify-center space-x-2 px-4 py-2.5 rounded-lg bg-brand-700 text-white font-medium">
+          <i data-lucide="file-down" class="w-4 h-4"></i>
+          <span>Download Resume (.docx)</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================================= -->
+  <!-- 2. HERO SECTION -->
+  <!-- ========================================================================= -->
+  <section id="hero" class="relative pt-32 pb-20 md:pt-40 md:pb-28 overflow-hidden bg-grid-pattern">
+    <!-- Glow Gradients -->
+    <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[550px] h-[350px] bg-cyan-500/10 blur-[130px] rounded-full pointer-events-none"></div>
+    <div class="absolute top-1/3 left-1/4 w-[400px] h-[300px] bg-brand-800/15 blur-[120px] rounded-full pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Left: Hero Copy -->
+        <div class="lg:col-span-7 space-y-6">
+          
+          <!-- Availability Badge -->
+          <div class="inline-flex items-center space-x-2 px-3 py-1.5 rounded-full bg-emerald-950/60 border border-emerald-800/50 text-emerald-400 text-xs font-medium">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            <span>Open to Data Analytics & Engineering Opportunities</span>
+          </div>
+
+          <!-- Main Headlines -->
+          <div class="space-y-2">
+            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-[1.15]">
+              Turning Data Into Decisions. <br>
+              <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-brand-500 to-emerald-400">
+                Building Analytics That Scale.
+              </span>
+            </h1>
+            <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl pt-2">
+              Data Analyst specializing in <strong class="text-white font-semibold">Python, SQL, R, ETL automation, Power BI, Streamlit, and GenAI</strong> — building end-to-end analytical solutions from raw, complex data to actionable business insights.
+            </p>
+          </div>
+
+          <!-- Primary & Secondary CTAs -->
+          <div class="flex flex-wrap items-center gap-3 pt-2">
+            <a href="#projects" class="inline-flex items-center space-x-2 px-5 py-3 rounded-lg bg-gradient-to-r from-brand-700 to-cyan-600 hover:from-brand-600 hover:to-cyan-500 text-white font-semibold text-sm shadow-md hover:shadow-cyan-500/20 transition-all">
+              <i data-lucide="layers" class="w-4 h-4"></i>
+              <span>View Projects</span>
+            </a>
             
-            <div class="glass-card project-card">
-                <div class="project-tags">
-                    <span class="tag">Python</span>
-                    <span class="tag">FastAPI</span>
-                    <span class="tag">GenAI</span>
-                </div>
-                <h3>FinAgent AI</h3>
-                <h4 class="sub-proj">OpenAI Build Week Hackathon</h4>
-                <p>Architected an autonomous financial analyst agent with 92% accuracy in investment theses. Engineered FastAPI backend processing 50+ concurrent requests. Developed API fallback ensuring 100% uptime via Redis caching. Demonstrated live to 500+ attendees.</p>
-            </div>
+            <button onclick="openResumeModal()" class="inline-flex items-center space-x-2 px-5 py-3 rounded-lg bg-slate-800/80 hover:bg-slate-700 text-slate-200 hover:text-white border border-slate-700 text-sm font-semibold transition-all">
+              <i data-lucide="eye" class="w-4 h-4 text-cyan-400"></i>
+              <span>View Full Resume</span>
+            </button>
 
-            <div class="glass-card project-card">
-                <div class="project-tags">
-                    <span class="tag">Python</span>
-                    <span class="tag">ETL</span>
-                    <span class="tag">LLM</span>
-                </div>
-                <h3>Universal E-Commerce GenAI Pipeline</h3>
-                <p>Built end-to-end ETL pipeline automating extraction of 10,000+ daily transactions with 98% data integrity. Integrated GenAI to categorize root-cause defects from customer feedback, reducing analysis time by 80%.</p>
-            </div>
+            <a href="Kalyani_Nemade_Resume.docx" download class="inline-flex items-center space-x-2 px-4 py-3 rounded-lg border border-slate-700 hover:border-cyan-500/80 text-slate-300 hover:text-white text-sm font-semibold transition-all">
+              <i data-lucide="download" class="w-4 h-4 text-emerald-400"></i>
+              <span>Download (.docx)</span>
+            </a>
+          </div>
 
-            <div class="glass-card project-card">
-                <div class="project-tags">
-                    <span class="tag">Pandas</span>
-                    <span class="tag">SQLite</span>
-                    <span class="tag">Streamlit</span>
-                </div>
-                <h3>Real-Time Analytics Engine</h3>
-                <p>Developed ETL pipeline processing 50,000+ transactional records reducing processing time by 65%. Built dashboard visualizing revenue trends and category performance enabling real-time decision-making.</p>
-            </div>
+          <!-- Social Links Strip -->
+          <div class="flex items-center space-x-5 pt-4 text-slate-400 text-xs font-mono">
+            <a href="https://linkedin.com/in/kalyani-nemade-work" target="_blank" class="flex items-center space-x-1.5 hover:text-cyan-400 transition-colors">
+              <i data-lucide="linkedin" class="w-4 h-4 text-cyan-400"></i>
+              <span>LinkedIn</span>
+            </a>
+            <span class="text-slate-600">•</span>
+            <a href="https://github.com/kalyaninemadework-pixel" target="_blank" class="flex items-center space-x-1.5 hover:text-cyan-400 transition-colors">
+              <i data-lucide="github" class="w-4 h-4 text-slate-200"></i>
+              <span>GitHub</span>
+            </a>
+            <span class="text-slate-600">•</span>
+            <a href="mailto:kalyani.nemade.work@gmail.com" class="flex items-center space-x-1.5 hover:text-cyan-400 transition-colors">
+              <i data-lucide="mail" class="w-4 h-4 text-emerald-400"></i>
+              <span>kalyani.nemade.work@gmail.com</span>
+            </a>
+          </div>
 
         </div>
-    </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="section fade-in">
-        <h2 class="section-title">Technical Skills</h2>
-        <div class="skills-container">
-            <div class="skill-category">
-                <h3>Languages & Databases</h3>
-                <div class="skill-tags">
-                    <span class="skill-pill">Python (Advanced)</span>
-                    <span class="skill-pill">SQL (Advanced)</span>
-                    <span class="skill-pill">JavaScript</span>
-                    <span class="skill-pill">PostgreSQL</span>
-                    <span class="skill-pill">MySQL</span>
-                    <span class="skill-pill">SQLite</span>
-                </div>
+        <!-- Right: Interactive Live Dashboard Engine Visual Element -->
+        <div class="lg:col-span-5">
+          <div class="rounded-xl border border-slate-800 bg-slate-900/90 shadow-2xl p-5 glow-cyan relative backdrop-blur-md">
+            
+            <!-- Window Control Header -->
+            <div class="flex items-center justify-between pb-3 mb-4 border-b border-slate-800 text-xs text-slate-400 font-mono">
+              <div class="flex items-center space-x-2">
+                <span class="w-2.5 h-2.5 rounded-full bg-red-500/80"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-yellow-500/80"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-emerald-500/80"></span>
+                <span class="ml-2 text-slate-400 font-semibold">live_analytics_engine.py</span>
+              </div>
+              <span class="text-emerald-400 flex items-center space-x-1">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span>
+                <span>EXEC: OK</span>
+              </span>
             </div>
-            <div class="skill-category">
-                <h3>Data & Analytics</h3>
-                <div class="skill-tags">
-                    <span class="skill-pill">Pandas</span>
-                    <span class="skill-pill">NumPy</span>
-                    <span class="skill-pill">Streamlit</span>
-                    <span class="skill-pill">Plotly</span>
-                    <span class="skill-pill">ETL Pipelines</span>
-                </div>
+
+            <!-- Real-time KPI Highlights Grid -->
+            <div class="grid grid-cols-3 gap-2.5 mb-4">
+              <div class="bg-slate-950/60 p-2.5 rounded-lg border border-slate-800/80">
+                <span class="text-[10px] text-slate-400 font-mono block">DAILY TXNS</span>
+                <span class="text-base font-bold text-cyan-400 font-mono">10,000+</span>
+                <span class="text-[9px] text-emerald-400 block font-mono">98% Integrity</span>
+              </div>
+              <div class="bg-slate-950/60 p-2.5 rounded-lg border border-slate-800/80">
+                <span class="text-[10px] text-slate-400 font-mono block">MODEL ACC</span>
+                <span class="text-base font-bold text-emerald-400 font-mono">92.0%</span>
+                <span class="text-[9px] text-cyan-400 block font-mono">GenAI-assisted</span>
+              </div>
+              <div class="bg-slate-950/60 p-2.5 rounded-lg border border-slate-800/80">
+                <span class="text-[10px] text-slate-400 font-mono block">ETL LATENCY</span>
+                <span class="text-base font-bold text-amber-400 font-mono">-65%</span>
+                <span class="text-[9px] text-slate-400 block font-mono">50k+ Records</span>
+              </div>
             </div>
-            <div class="skill-category">
-                <h3>Backend & AI</h3>
-                <div class="skill-tags">
-                    <span class="skill-pill">FastAPI</span>
-                    <span class="skill-pill">AsyncIO</span>
-                    <span class="skill-pill">REST APIs</span>
-                    <span class="skill-pill">Generative AI</span>
-                    <span class="skill-pill">LLM Integration</span>
-                </div>
+
+            <!-- Live Chart Canvas Element -->
+            <div class="bg-slate-950/70 p-3 rounded-lg border border-slate-800 mb-3">
+              <div class="flex items-center justify-between text-xs text-slate-300 mb-2 font-mono">
+                <span class="text-[11px] text-slate-400">REAL-TIME REVENUE VELOCITY</span>
+                <span class="text-cyan-400 text-[10px] font-semibold">● 100% Automated</span>
+              </div>
+              <div class="h-28 w-full">
+                <canvas id="heroChart"></canvas>
+              </div>
             </div>
-            <div class="skill-category">
-                <h3>Cloud & Tools</h3>
-                <div class="skill-tags">
-                    <span class="skill-pill">AWS (EC2, RDS)</span>
-                    <span class="skill-pill">Docker</span>
-                    <span class="skill-pill">Git</span>
-                </div>
+
+            <!-- Terminal Stream Logs -->
+            <div class="bg-slate-950 p-2.5 rounded-lg border border-slate-800 text-[11px] font-mono text-slate-300 space-y-1">
+              <div class="flex items-center text-slate-500">
+                <span class="text-cyan-400 mr-1.5">$</span>
+                <span class="text-slate-300">python -m etl_pipeline --source=transactions</span>
+              </div>
+              <div class="text-emerald-400 text-[10px] flex items-center justify-between">
+                <span>[SUCCESS] 50,000 records processed (AsyncIO)</span>
+                <span class="text-slate-500">0.42s</span>
+              </div>
+              <div class="text-cyan-300 text-[10px] flex items-center justify-between">
+                <span>[STATS] Logistic Reg AUC: 0.8721 | Acc: 81.46%</span>
+                <span class="text-slate-500">R:caret</span>
+              </div>
             </div>
+
+          </div>
         </div>
-    </section>
 
-    <!-- Education Section -->
-    <section id="education" class="section fade-in">
-        <h2 class="section-title">Education</h2>
-        <div class="glass-card timeline-item">
-            <div class="timeline-date">Class of 2026 • GPA: 7.14/10</div>
-            <h3>Bachelor of Computer Applications (BCA)</h3>
-            <h4>RDG Women's College, Sant Gadge Baba Amravati University</h4>
-            <ul>
-                <li>Specialization in Software Engineering</li>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================= -->
+  <!-- 3. ABOUT / PROFESSIONAL SUMMARY & STATS -->
+  <!-- ========================================================================= -->
+  <section id="about" class="py-20 border-t border-slate-800/80 bg-slate-900/40 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block mb-2">Executive Summary</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+          Turning Complex Data Into Production Analytics
+        </h2>
+      </div>
+
+      <!-- Professional Story Narrative -->
+      <div class="max-w-4xl mx-auto bg-slate-900/80 border border-slate-800 p-6 sm:p-8 rounded-2xl shadow-xl relative backdrop-blur-sm mb-12">
+        <p class="text-base sm:text-lg text-slate-300 leading-relaxed">
+          Analytical Data Analyst with hands-on experience across <strong class="text-white">four internships</strong> and <strong class="text-white">10+ GitHub repositories</strong> spanning Python, SQL, R, and Power BI. Builds end-to-end automated ETL pipelines, runs statistical hypothesis testing and predictive modeling (Logistic Regression), and ships interactive executive dashboards using Power BI and Streamlit. Track record of turning large-scale financial and enterprise datasets into actionable business insight, including a <strong class="text-cyan-400">40%+ reduction in manual data validation effort</strong>.
+        </p>
+      </div>
+
+      <!-- 3 Key Visual Stat Highlights -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
+        
+        <div class="p-6 rounded-xl border border-slate-800 bg-slate-900/60 hover:border-cyan-500/40 transition-all text-center">
+          <div class="text-3xl sm:text-4xl font-extrabold text-cyan-400 font-mono mb-2">4+</div>
+          <div class="text-sm font-semibold text-white">Internship Experiences</div>
+          <p class="text-xs text-slate-400 mt-1">Bluestock FinTech, Cognifyz, Unified Mentor & YuvaIntern</p>
+        </div>
+
+        <div class="p-6 rounded-xl border border-slate-800 bg-slate-900/60 hover:border-emerald-500/40 transition-all text-center">
+          <div class="text-3xl sm:text-4xl font-extrabold text-emerald-400 font-mono mb-2">10+</div>
+          <div class="text-sm font-semibold text-white">GitHub Repositories</div>
+          <p class="text-xs text-slate-400 mt-1">Public, verifiable production-style codebases</p>
+        </div>
+
+        <div class="p-6 rounded-xl border border-slate-800 bg-slate-900/60 hover:border-amber-500/40 transition-all text-center">
+          <div class="text-3xl sm:text-4xl font-extrabold text-amber-400 font-mono mb-2">40%+</div>
+          <div class="text-sm font-semibold text-white">Validation Effort Reduced</div>
+          <p class="text-xs text-slate-400 mt-1">Via automated Python (Pandas) & SQL pipelines</p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================================= -->
+  <!-- 4. TECHNICAL SKILLS SECTION (5 EXACT CATEGORIES) -->
+  <!-- ========================================================================= -->
+  <section id="skills" class="py-20 border-t border-slate-800/80 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block mb-2">Technical Proficiency</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+          Tools, Languages & Architecture Stack
+        </h2>
+        <p class="text-sm text-slate-400 mt-2">Structured into 5 core competencies without arbitrary percentage bars.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- 1. Programming & Query -->
+        <div class="p-6 rounded-xl border border-slate-800 bg-slate-900/70 hover:border-cyan-500/40 transition-all">
+          <div class="flex items-center space-x-3 mb-4 text-cyan-400">
+            <i data-lucide="code" class="w-5 h-5"></i>
+            <h3 class="font-bold text-white text-base">Programming & Query</h3>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-200 border border-slate-700">Python</span>
+            <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-200 border border-slate-700">Pandas</span>
+            <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-200 border border-slate-700">NumPy</span>
+            <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-200 border border-slate-700">Matplotlib</span>
+            <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-200 border border-slate-700">Seaborn</span>
+            <span class="px-2.5 py-1 text-xs font-mono rounded bg-cyan-950/80 text-cyan-300 border border-cyan-700/50 font-bold">SQL</span>
+            <span class="px-2.5 py-1 text-xs font-mono rounded bg-brand-950/80 text-brand-300 border border-brand-700/50 font-bold">R</span>
+            <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-200 border border-slate-700">ggplot2</span>
+            <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-200 border border-slate-700">dplyr</span>
+            <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-200 border border-slate-700">caret</span>
+            <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-200 border border-slate-700">pROC</span>
+            <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-200 border border-slate-700">Bash</span>
+          </div>
+        </div>
+
+        <!-- 2. Data Analysis & Statistics -->
+        <div class="p-6 rounded-xl border border-slate-800 bg-slate-900/70 hover:border-emerald-500/40 transition-all">
+          <div class="flex items-center space-x-3 mb-4 text-emerald-400">
+            <i data-lucide="sigma" class="w-5 h-5"></i>
+            <h3 class="font-bold text-white text-base">Data Analysis & Statistics</h3>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-200 border border-slate-700">EDA</span>
+            <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-200 border border-slate-700">Hypothesis Testing</span>
+            <span class="px-2.5 py-1 text-xs font-mono rounded bg-emerald-950/80 text-emerald-300 border border-emerald-700/50 font-bold">Logistic Regression</span>
+            <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-200 border border-slate-700">Decision Trees</span>
+            <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-200 border border-slate-700">IQR Outlier Treatment</span>
+            <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-200 border border-slate-700">Data Normalization</span>
+          </div>
+        </div>
+
+        <!-- 3. BI & Dashboarding -->
+        <div class="p-6 rounded-xl border border-slate-800 bg-slate-900/70 hover:border-amber-500/40 transition-all">
+          <div class="flex items-center space-x-3 mb-4 text-amber-400">
+            <i data-lucide="bar-chart-3" class="w-5 h-5"></i>
+            <h3 class="font-bold text-white text-base">BI & Dashboarding</h3>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 text-xs font-mono rounded bg-amber-950/80 text-amber-300 border border-amber-700/50 font-bold">Power BI</span>
+            <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-200 border border-slate-700">Tableau</span>
+            <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-200 border border-slate-700">Streamlit</span>
+            <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-200 border border-slate-700">Plotly</span>
+            <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-200 border border-slate-700">Interactive KPI Dashboards</span>
+            <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-200 border border-slate-700">Executive Reporting</span>
+            <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-200 border border-slate-700">Data Storytelling</span>
+          </div>
+        </div>
+
+        <!-- 4. Data Engineering & ETL -->
+        <div class="p-6 rounded-xl border border-slate-800 bg-slate-900/70 hover:border-brand-500/40 transition-all">
+          <div class="flex items-center space-x-3 mb-4 text-brand-400">
+            <i data-lucide="git-branch" class="w-5 h-5"></i>
+            <h3 class="font-bold text-white text-base">Data Engineering & ETL</h3>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 text-xs font-mono rounded bg-brand-950/80 text-brand-300 border border-brand-700/50 font-bold">Automated ETL Pipelines</span>
+            <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-200 border border-slate-700">Data Preprocessing</span>
+            <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-200 border border-slate-700">Data Modeling</span>
+            <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-200 border border-slate-700">Workflow Automation</span>
+            <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-200 border border-slate-700">AsyncIO</span>
+          </div>
+        </div>
+
+        <!-- 5. Databases & Cloud -->
+        <div class="p-6 rounded-xl border border-slate-800 bg-slate-900/70 hover:border-violet-500/40 transition-all lg:col-span-2">
+          <div class="flex items-center space-x-3 mb-4 text-violet-400">
+            <i data-lucide="database" class="w-5 h-5"></i>
+            <h3 class="font-bold text-white text-base">Databases & Cloud</h3>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-200 border border-slate-700">PostgreSQL</span>
+            <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-200 border border-slate-700">MySQL</span>
+            <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-200 border border-slate-700">SQLite</span>
+            <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-200 border border-slate-700">Redis</span>
+            <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-200 border border-slate-700">AWS S3</span>
+            <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-200 border border-slate-700">AWS EC2</span>
+            <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-200 border border-slate-700">Docker</span>
+            <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-200 border border-slate-700">Git/GitHub</span>
+            <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-200 border border-slate-700">REST APIs</span>
+            <span class="px-2.5 py-1 text-xs font-mono rounded bg-violet-950/80 text-violet-300 border border-violet-700/50 font-bold">LLM/GenAI Integration</span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================================= -->
+  <!-- 5. EXPERIENCE TIMELINE -->
+  <!-- ========================================================================= -->
+  <section id="experience" class="py-20 border-t border-slate-800/80 bg-slate-900/30 relative">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block mb-2">Track Record</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+          Professional Internship Journey
+        </h2>
+      </div>
+
+      <!-- Vertical Timeline Wrapper -->
+      <div class="relative border-l-2 border-slate-800 ml-4 md:ml-32 space-y-10">
+
+        <!-- 1. Cognifyz IT Solutions -->
+        <div class="relative pl-6 sm:pl-8">
+          <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-cyan-500 border-4 border-darkbg-900"></div>
+          <div class="md:absolute md:-left-32 md:top-1 text-xs font-mono text-cyan-400 md:text-right md:w-24">
+            Aug 2026 – Present
+          </div>
+          <div class="bg-slate-900/90 border border-slate-800 p-5 rounded-xl">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <h3 class="text-base font-bold text-white">Data Analysis Intern</h3>
+              <span class="text-xs text-slate-300 font-medium px-2 py-0.5 rounded bg-slate-800">Cognifyz IT Solutions Pvt. Ltd.</span>
+            </div>
+            <ul class="space-y-1.5 text-xs text-slate-300 list-disc list-inside">
+              <li>Developed Python data-processing scripts using Pandas and NumPy to clean, normalize, and manipulate complex enterprise datasets.</li>
+              <li>Conducted EDA to detect feature correlations, handle outliers, and engineer high-impact features.</li>
+              <li>Created data visualizations and summary reports translating raw data into actionable decision-making metrics.</li>
             </ul>
+          </div>
         </div>
-    </section>
 
-    <!-- Certifications Section -->
-    <section id="certifications" class="section fade-in">
-        <h2 class="section-title">Certifications</h2>
-        <div class="glass-card about-card" style="text-align: left;">
-            <ul style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 15px;">
-                <li>Data Analytics Essentials (Cisco)</li>
-                <li>Python Essentials 1 & 2 (Cisco)</li>
-                <li>AWS Solutions Architecture (Forage)</li>
-                <li>Generative AI Studio (Google Cloud)</li>
-                <li>Cloud Computing Fundamentals (Google Cloud)</li>
-                <li>Prompt Engineering (Microsoft)</li>
-                <li>GenAI Data Analytics (TCS)</li>
-                <li>Advanced Software Engineering (Walmart, Forage)</li>
-                <li>Software Testing & QA (JPMorgan Chase, Forage)</li>
-                <li>Technology and Cyber Simulation (Deloitte)</li>
+        <!-- 2. Unified Mentor -->
+        <div class="relative pl-6 sm:pl-8">
+          <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-brand-500 border-4 border-darkbg-900"></div>
+          <div class="md:absolute md:-left-32 md:top-1 text-xs font-mono text-brand-400 md:text-right md:w-24">
+            Jul 2026 – Present
+          </div>
+          <div class="bg-slate-900/90 border border-slate-800 p-5 rounded-xl">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <h3 class="text-base font-bold text-white">Data Analyst Intern</h3>
+              <span class="text-xs text-slate-300 font-medium px-2 py-0.5 rounded bg-slate-800">Unified Mentor Pvt. Ltd.</span>
+            </div>
+            <ul class="space-y-1.5 text-xs text-slate-300 list-disc list-inside">
+              <li>Reduced manual data validation effort by <strong class="text-cyan-400">40%+</strong> by architecting automated data-cleaning workflows using Python/Pandas and SQL.</li>
+              <li>Surfaced critical business trends through optimized SQL aggregation queries using multi-table JOINs, GROUP BY, and window functions.</li>
+              <li>Designed interactive Power BI and Streamlit dashboards covering revenue, customer churn, and operational performance KPIs.</li>
             </ul>
+          </div>
         </div>
-    </section>
 
-    <!-- Footer -->
-    <footer>
-        <p>&copy; 2026 Kalyani Gajanan Nemade. Built with Data & AI.</p>
-    </footer>
+        <!-- 3. YuvaIntern (NSDC) -->
+        <div class="relative pl-6 sm:pl-8">
+          <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-emerald-500 border-4 border-darkbg-900"></div>
+          <div class="md:absolute md:-left-32 md:top-1 text-xs font-mono text-emerald-400 md:text-right md:w-24">
+            Jul – Aug 2026
+          </div>
+          <div class="bg-slate-900/90 border border-slate-800 p-5 rounded-xl">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <h3 class="text-base font-bold text-white">Virtual R Data Analyst Intern</h3>
+              <span class="text-xs text-slate-300 font-medium px-2 py-0.5 rounded bg-slate-800">YuvaIntern — NSDC-affiliated</span>
+            </div>
+            <ul class="space-y-1.5 text-xs text-slate-300 list-disc list-inside">
+              <li>Completed a 4-week end-to-end data analytics lifecycle using the Titanic dataset containing 891 records.</li>
+              <li>Performed demographic-grouped median imputation and 99th-percentile IQR outlier capping with 8+ ggplot2 visualizations.</li>
+              <li>Conducted 4 statistical hypothesis tests and built Logistic Regression achieving <strong class="text-emerald-400">81.46% accuracy and 0.8721 AUC-ROC</strong>.</li>
+            </ul>
+          </div>
+        </div>
 
-    <script src="script.js"></script>
+        <!-- 4. iBase Electrosoft -->
+        <div class="relative pl-6 sm:pl-8">
+          <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-violet-500 border-4 border-darkbg-900"></div>
+          <div class="md:absolute md:-left-32 md:top-1 text-xs font-mono text-violet-400 md:text-right md:w-24">
+            Jun – Jul 2025
+          </div>
+          <div class="bg-slate-900/90 border border-slate-800 p-5 rounded-xl">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <h3 class="text-base font-bold text-white">Python Development Trainee</h3>
+              <span class="text-xs text-slate-300 font-medium px-2 py-0.5 rounded bg-slate-800">iBase Electrosoft</span>
+            </div>
+            <ul class="space-y-1.5 text-xs text-slate-300 list-disc list-inside">
+              <li>Supported PostgreSQL schema review, normalization, and query optimization.</li>
+              <li>Engineered FastAPI data-ingestion endpoints and implemented AsyncIO concurrent processing to improve API response latency.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 5. Bluestock Fintech (Upcoming/Confirmed) -->
+        <div class="relative pl-6 sm:pl-8">
+          <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-amber-400 border-4 border-darkbg-900 animate-pulse"></div>
+          <div class="md:absolute md:-left-32 md:top-1 text-xs font-mono text-amber-400 md:text-right md:w-24">
+            Sep – Oct 2026
+          </div>
+          <div class="bg-slate-900/90 border border-amber-900/40 p-5 rounded-xl relative overflow-hidden">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <div class="flex items-center space-x-2">
+                <h3 class="text-base font-bold text-white">Incoming Data Analyst Intern</h3>
+                <span class="text-[10px] font-mono font-bold px-2 py-0.5 rounded bg-amber-950 text-amber-300 border border-amber-700/50">CONFIRMED / UPCOMING</span>
+              </div>
+              <span class="text-xs text-slate-300 font-medium px-2 py-0.5 rounded bg-slate-800">Bluestock Fintech</span>
+            </div>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              FinTech analytics role involving trading transaction data, user conversion funnels, and business KPIs including CAC and retention. Scope includes writing optimized SQL queries and partnering with cross-functional leadership on data-backed product strategy.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================================= -->
+  <!-- 6. FEATURED PROJECTS (WITH INTERACTIVE FILTERS & ARCHITECTURES) -->
+  <!-- ========================================================================= -->
+  <section id="projects" class="py-20 border-t border-slate-800/80 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block mb-2">Production Portfolios</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+          Featured Engineering & Analytics Projects
+        </h2>
+      </div>
+
+      <!-- Dynamic Project Filter Bar -->
+      <div class="flex flex-wrap items-center justify-center gap-2 mb-12">
+        <button onclick="filterProjects('all')" class="filter-btn active px-3.5 py-1.5 rounded-lg text-xs font-mono font-semibold transition-all bg-cyan-600 text-white" data-filter="all">All</button>
+        <button onclick="filterProjects('python')" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-mono font-semibold transition-all bg-slate-800 hover:bg-slate-700 text-slate-300" data-filter="python">Python</button>
+        <button onclick="filterProjects('sql')" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-mono font-semibold transition-all bg-slate-800 hover:bg-slate-700 text-slate-300" data-filter="sql">SQL</button>
+        <button onclick="filterProjects('r')" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-mono font-semibold transition-all bg-slate-800 hover:bg-slate-700 text-slate-300" data-filter="r">R</button>
+        <button onclick="filterProjects('powerbi')" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-mono font-semibold transition-all bg-slate-800 hover:bg-slate-700 text-slate-300" data-filter="powerbi">Power BI</button>
+        <button onclick="filterProjects('etl')" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-mono font-semibold transition-all bg-slate-800 hover:bg-slate-700 text-slate-300" data-filter="etl">ETL</button>
+        <button onclick="filterProjects('genai')" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-mono font-semibold transition-all bg-slate-800 hover:bg-slate-700 text-slate-300" data-filter="genai">GenAI</button>
+        <button onclick="filterProjects('datascience')" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-mono font-semibold transition-all bg-slate-800 hover:bg-slate-700 text-slate-300" data-filter="datascience">Data Science</button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+        <!-- PROJECT 1: FinAgent AI -->
+        <div class="project-card p-6 sm:p-7 rounded-2xl border border-slate-800 bg-slate-900/80 hover:border-cyan-500/50 transition-all flex flex-col justify-between" data-tags="python,genai,etl,datascience">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs font-mono text-cyan-400 font-semibold uppercase tracking-wide">GenAI + FinTech Engine</span>
+              <a href="https://github.com/kalyaninemadework-pixel/FinAgent-Hackathon" target="_blank" class="p-1.5 rounded-lg text-slate-400 hover:text-white bg-slate-800 hover:bg-slate-700 transition-colors">
+                <i data-lucide="github" class="w-4 h-4"></i>
+              </a>
+            </div>
+            
+            <h3 class="text-xl font-bold text-white mb-2">FinAgent AI — Autonomous Financial Analyst</h3>
+            <p class="text-xs text-slate-300 leading-relaxed mb-4">
+              Built an autonomous GenAI financial-analysis engine pulling real-time market data to generate investment theses with 92% accuracy.
+            </p>
+
+            <!-- Architecture / Flow Visualization -->
+            <div class="p-3 rounded-lg bg-slate-950 border border-slate-800/80 mb-4 font-mono text-[10px] text-slate-300">
+              <div class="text-[9px] text-slate-400 uppercase font-semibold mb-1">Architecture Flow:</div>
+              <div class="flex flex-wrap items-center gap-1.5 text-cyan-300">
+                <span>Market Data</span>
+                <i data-lucide="arrow-right" class="w-3 h-3 text-slate-500 inline"></i>
+                <span>FastAPI Processing</span>
+                <i data-lucide="arrow-right" class="w-3 h-3 text-slate-500 inline"></i>
+                <span>GenAI Analysis</span>
+                <i data-lucide="arrow-right" class="w-3 h-3 text-slate-500 inline"></i>
+                <span>Financial Thesis</span>
+                <i data-lucide="arrow-right" class="w-3 h-3 text-slate-500 inline"></i>
+                <span class="text-emerald-400">Streamlit UI</span>
+              </div>
+            </div>
+
+            <!-- Key Achievements -->
+            <div class="space-y-1 mb-5 text-xs text-slate-300">
+              <div class="flex items-center space-x-2">
+                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-cyan-400 flex-shrink-0"></i>
+                <span><strong>92% reported accuracy</strong> generating investment theses</span>
+              </div>
+              <div class="flex items-center space-x-2">
+                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-cyan-400 flex-shrink-0"></i>
+                <span>Handled <strong>50+ concurrent requests</strong> via FastAPI & Redis caching</span>
+              </div>
+              <div class="flex items-center space-x-2">
+                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-cyan-400 flex-shrink-0"></i>
+                <span>Live prototype presented to <strong>500+ hackathon attendees</strong></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tags & CTA -->
+          <div>
+            <div class="flex flex-wrap gap-1.5 mb-4">
+              <span class="px-2 py-0.5 text-[10px] font-mono rounded bg-slate-800 text-slate-300">Python</span>
+              <span class="px-2 py-0.5 text-[10px] font-mono rounded bg-slate-800 text-slate-300">FastAPI</span>
+              <span class="px-2 py-0.5 text-[10px] font-mono rounded bg-slate-800 text-slate-300">GenAI</span>
+              <span class="px-2 py-0.5 text-[10px] font-mono rounded bg-slate-800 text-slate-300">Streamlit</span>
+              <span class="px-2 py-0.5 text-[10px] font-mono rounded bg-slate-800 text-slate-300">Redis</span>
+            </div>
+            <a href="https://github.com/kalyaninemadework-pixel/FinAgent-Hackathon" target="_blank" class="w-full inline-flex items-center justify-center space-x-2 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-semibold border border-slate-700 transition-colors">
+              <i data-lucide="github" class="w-3.5 h-3.5"></i>
+              <span>View on GitHub (FinAgent-Hackathon)</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- PROJECT 2: Universal E-Commerce GenAI Pipeline -->
+        <div class="project-card p-6 sm:p-7 rounded-2xl border border-slate-800 bg-slate-900/80 hover:border-emerald-500/50 transition-all flex flex-col justify-between" data-tags="python,etl,genai,sql">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs font-mono text-emerald-400 font-semibold uppercase tracking-wide">Automated ETL Pipeline</span>
+              <a href="https://github.com/kalyaninemadework-pixel/ecommerce-genai-insights" target="_blank" class="p-1.5 rounded-lg text-slate-400 hover:text-white bg-slate-800 hover:bg-slate-700 transition-colors">
+                <i data-lucide="github" class="w-4 h-4"></i>
+              </a>
+            </div>
+            
+            <h3 class="text-xl font-bold text-white mb-2">Universal E-Commerce GenAI Pipeline</h3>
+            <p class="text-xs text-slate-300 leading-relaxed mb-4">
+              Automated extraction and processing of 10,000+ daily transactions through a scalable Python ETL pipeline with LLM-powered feedback categorization.
+            </p>
+
+            <!-- Architecture / Flow Visualization -->
+            <div class="p-3 rounded-lg bg-slate-950 border border-slate-800/80 mb-4 font-mono text-[10px] text-slate-300">
+              <div class="text-[9px] text-slate-400 uppercase font-semibold mb-1">Pipeline Architecture:</div>
+              <div class="flex flex-wrap items-center gap-1.5 text-emerald-300">
+                <span>Data Sources</span>
+                <i data-lucide="arrow-right" class="w-3 h-3 text-slate-500 inline"></i>
+                <span>Extraction</span>
+                <i data-lucide="arrow-right" class="w-3 h-3 text-slate-500 inline"></i>
+                <span>Transformation</span>
+                <i data-lucide="arrow-right" class="w-3 h-3 text-slate-500 inline"></i>
+                <span>Validation</span>
+                <i data-lucide="arrow-right" class="w-3 h-3 text-slate-500 inline"></i>
+                <span>SQLite/LLM</span>
+                <i data-lucide="arrow-right" class="w-3 h-3 text-slate-500 inline"></i>
+                <span class="text-cyan-400">Insights</span>
+              </div>
+            </div>
+
+            <!-- Key Achievements -->
+            <div class="space-y-1 mb-5 text-xs text-slate-300">
+              <div class="flex items-center space-x-2">
+                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-emerald-400 flex-shrink-0"></i>
+                <span><strong>10,000+ daily transactions</strong> processed with <strong>98% data integrity</strong></span>
+              </div>
+              <div class="flex items-center space-x-2">
+                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-emerald-400 flex-shrink-0"></i>
+                <span><strong>80% reduction</strong> in manual customer-feedback analysis overhead</span>
+              </div>
+              <div class="flex items-center space-x-2">
+                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-emerald-400 flex-shrink-0"></i>
+                <span>Automated defect tagging via integrated LLM intelligence</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tags & CTA -->
+          <div>
+            <div class="flex flex-wrap gap-1.5 mb-4">
+              <span class="px-2 py-0.5 text-[10px] font-mono rounded bg-slate-800 text-slate-300">Python</span>
+              <span class="px-2 py-0.5 text-[10px] font-mono rounded bg-slate-800 text-slate-300">FastAPI</span>
+              <span class="px-2 py-0.5 text-[10px] font-mono rounded bg-slate-800 text-slate-300">ETL</span>
+              <span class="px-2 py-0.5 text-[10px] font-mono rounded bg-slate-800 text-slate-300">LLM</span>
+              <span class="px-2 py-0.5 text-[10px] font-mono rounded bg-slate-800 text-slate-300">SQLite</span>
+            </div>
+            <a href="https://github.com/kalyaninemadework-pixel/ecommerce-genai-insights" target="_blank" class="w-full inline-flex items-center justify-center space-x-2 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-semibold border border-slate-700 transition-colors">
+              <i data-lucide="github" class="w-3.5 h-3.5"></i>
+              <span>View on GitHub (ecommerce-genai-insights)</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- PROJECT 3: Real-Time E-Commerce Analytics Dashboard -->
+        <div class="project-card p-6 sm:p-7 rounded-2xl border border-slate-800 bg-slate-900/80 hover:border-amber-500/50 transition-all flex flex-col justify-between" data-tags="python,powerbi,etl">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs font-mono text-amber-400 font-semibold uppercase tracking-wide">BI & Dashboarding</span>
+              <a href="https://github.com/kalyaninemadework-pixel/ecommerce-analytics-dashboard" target="_blank" class="p-1.5 rounded-lg text-slate-400 hover:text-white bg-slate-800 hover:bg-slate-700 transition-colors">
+                <i data-lucide="github" class="w-4 h-4"></i>
+              </a>
+            </div>
+            
+            <h3 class="text-xl font-bold text-white mb-2">Real-Time E-Commerce Analytics Dashboard</h3>
+            <p class="text-xs text-slate-300 leading-relaxed mb-4">
+              Real-time analytics and cohort dashboard built for large-scale transactional business data.
+            </p>
+
+            <!-- Key Metric Visual Card -->
+            <div class="grid grid-cols-2 gap-2 p-3 rounded-lg bg-slate-950 border border-slate-800/80 mb-4 font-mono">
+              <div>
+                <span class="text-[9px] text-slate-400 block">RECORDS PROCESSED</span>
+                <span class="text-sm font-bold text-amber-400">50,000+ Records</span>
+              </div>
+              <div>
+                <span class="text-[9px] text-slate-400 block">INGESTION LATENCY</span>
+                <span class="text-sm font-bold text-emerald-400">Reduced by 65%</span>
+              </div>
+            </div>
+
+            <!-- Key Achievements -->
+            <div class="space-y-1 mb-5 text-xs text-slate-300">
+              <div class="flex items-center space-x-2">
+                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-amber-400 flex-shrink-0"></i>
+                <span>Automated revenue velocity & category trends tracking</span>
+              </div>
+              <div class="flex items-center space-x-2">
+                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-amber-400 flex-shrink-0"></i>
+                <span>Built customer churn cohorts and retention analysis matrix</span>
+              </div>
+              <div class="flex items-center space-x-2">
+                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-amber-400 flex-shrink-0"></i>
+                <span>Power BI & Streamlit interactive drill-down interface</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tags & CTA -->
+          <div>
+            <div class="flex flex-wrap gap-1.5 mb-4">
+              <span class="px-2 py-0.5 text-[10px] font-mono rounded bg-slate-800 text-slate-300">Python</span>
+              <span class="px-2 py-0.5 text-[10px] font-mono rounded bg-slate-800 text-slate-300">Pandas</span>
+              <span class="px-2 py-0.5 text-[10px] font-mono rounded bg-slate-800 text-slate-300">Power BI</span>
+              <span class="px-2 py-0.5 text-[10px] font-mono rounded bg-slate-800 text-slate-300">Streamlit</span>
+            </div>
+            <a href="https://github.com/kalyaninemadework-pixel/ecommerce-analytics-dashboard" target="_blank" class="w-full inline-flex items-center justify-center space-x-2 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-semibold border border-slate-700 transition-colors">
+              <i data-lucide="github" class="w-3.5 h-3.5"></i>
+              <span>View on GitHub (ecommerce-analytics-dashboard)</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- PROJECT 4: Titanic R Data Analysis & Modeling -->
+        <div class="project-card p-6 sm:p-7 rounded-2xl border border-slate-800 bg-slate-900/80 hover:border-brand-500/50 transition-all flex flex-col justify-between" data-tags="r,datascience">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs font-mono text-brand-400 font-semibold uppercase tracking-wide">R Statistics & Machine Learning</span>
+              <a href="https://github.com/kalyaninemadework-pixel/titanic-r-data-analysis" target="_blank" class="p-1.5 rounded-lg text-slate-400 hover:text-white bg-slate-800 hover:bg-slate-700 transition-colors">
+                <i data-lucide="github" class="w-4 h-4"></i>
+              </a>
+            </div>
+            
+            <h3 class="text-xl font-bold text-white mb-2">Titanic R Data Analysis & Predictive Modeling</h3>
+            <p class="text-xs text-slate-300 leading-relaxed mb-4">
+              End-to-end statistical analysis and predictive modeling workflow using 891 Titanic passenger records.
+            </p>
+
+            <!-- Model Performance Callout -->
+            <div class="grid grid-cols-2 gap-2 p-3 rounded-lg bg-slate-950 border border-slate-800/80 mb-4 font-mono">
+              <div class="border-r border-slate-800 pr-2">
+                <span class="text-[9px] text-slate-400 block">TEST ACCURACY</span>
+                <span class="text-base font-bold text-emerald-400">81.46%</span>
+              </div>
+              <div class="pl-2">
+                <span class="text-[9px] text-slate-400 block">AUC-ROC SCORE</span>
+                <span class="text-base font-bold text-cyan-400">0.8721</span>
+              </div>
+            </div>
+
+            <!-- Key Achievements -->
+            <div class="space-y-1 mb-5 text-xs text-slate-300">
+              <div class="flex items-center space-x-2">
+                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-brand-400 flex-shrink-0"></i>
+                <span>Median-grouped imputation & 99th-percentile IQR outlier capping</span>
+              </div>
+              <div class="flex items-center space-x-2">
+                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-brand-400 flex-shrink-0"></i>
+                <span>Generated 8+ ggplot2 visual charts (density plots, heatmaps)</span>
+              </div>
+              <div class="flex items-center space-x-2">
+                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-brand-400 flex-shrink-0"></i>
+                <span>Conducted 4 hypothesis tests (Chi-Square & t-Tests, p < 0.05)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tags & CTA -->
+          <div>
+            <div class="flex flex-wrap gap-1.5 mb-4">
+              <span class="px-2 py-0.5 text-[10px] font-mono rounded bg-slate-800 text-slate-300">R</span>
+              <span class="px-2 py-0.5 text-[10px] font-mono rounded bg-slate-800 text-slate-300">ggplot2</span>
+              <span class="px-2 py-0.5 text-[10px] font-mono rounded bg-slate-800 text-slate-300">caret</span>
+              <span class="px-2 py-0.5 text-[10px] font-mono rounded bg-slate-800 text-slate-300">pROC</span>
+              <span class="px-2 py-0.5 text-[10px] font-mono rounded bg-slate-800 text-slate-300">Statistics</span>
+            </div>
+            <a href="https://github.com/kalyaninemadework-pixel/titanic-r-data-analysis" target="_blank" class="w-full inline-flex items-center justify-center space-x-2 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-semibold border border-slate-700 transition-colors">
+              <i data-lucide="github" class="w-3.5 h-3.5"></i>
+              <span>View on GitHub (titanic-r-data-analysis)</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================================= -->
+  <!-- 7. DATA ANALYTICS PROCESS PIPELINE ("How I Work With Data") -->
+  <!-- ========================================================================= -->
+  <section id="process" class="py-20 border-t border-slate-800/80 bg-slate-900/30 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block mb-2">Methodology</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+          How I Work With Data
+        </h2>
+        <p class="text-sm text-slate-400 mt-2">A structured 8-step end-to-end data pipeline from problem formulation to business impact.</p>
+      </div>
+
+      <!-- 8-Step Connected Pipeline Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+
+        <!-- 01 Understand -->
+        <div class="p-5 rounded-xl border border-slate-800 bg-slate-900/70 hover:border-cyan-500/40 transition-all">
+          <span class="text-xs font-mono text-cyan-400 font-bold block mb-1">01 — Understand</span>
+          <h4 class="text-sm font-bold text-white mb-1">Business Problem</h4>
+          <p class="text-xs text-slate-400">Defining stakeholder objectives, scoping metrics & key business questions.</p>
+        </div>
+
+        <!-- 02 Collect -->
+        <div class="p-5 rounded-xl border border-slate-800 bg-slate-900/70 hover:border-cyan-500/40 transition-all">
+          <span class="text-xs font-mono text-cyan-400 font-bold block mb-1">02 — Collect</span>
+          <h4 class="text-sm font-bold text-white mb-1">Data Ingestion</h4>
+          <p class="text-xs text-slate-400">APIs, PostgreSQL/MySQL databases, and transactional raw files.</p>
+        </div>
+
+        <!-- 03 Clean -->
+        <div class="p-5 rounded-xl border border-slate-800 bg-slate-900/70 hover:border-cyan-500/40 transition-all">
+          <span class="text-xs font-mono text-emerald-400 font-bold block mb-1">03 — Clean</span>
+          <h4 class="text-sm font-bold text-white mb-1">Validation & Cleaning</h4>
+          <p class="text-xs text-slate-400">Grouped imputation, IQR outlier capping & structural integrity checks.</p>
+        </div>
+
+        <!-- 04 Transform -->
+        <div class="p-5 rounded-xl border border-slate-800 bg-slate-900/70 hover:border-emerald-500/40 transition-all">
+          <span class="text-xs font-mono text-emerald-400 font-bold block mb-1">04 — Transform</span>
+          <h4 class="text-sm font-bold text-white mb-1">ETL & Feature Eng</h4>
+          <p class="text-xs text-slate-400">Pandas/SQL joins, aggregations, window functions & encoding.</p>
+        </div>
+
+        <!-- 05 Analyze -->
+        <div class="p-5 rounded-xl border border-slate-800 bg-slate-900/70 hover:border-amber-500/40 transition-all">
+          <span class="text-xs font-mono text-amber-400 font-bold block mb-1">05 — Analyze</span>
+          <h4 class="text-sm font-bold text-white mb-1">EDA & Statistics</h4>
+          <p class="text-xs text-slate-400">Hypothesis tests (Chi-Sq, t-Test) & predictive classification modeling.</p>
+        </div>
+
+        <!-- 06 Visualize -->
+        <div class="p-5 rounded-xl border border-slate-800 bg-slate-900/70 hover:border-amber-500/40 transition-all">
+          <span class="text-xs font-mono text-amber-400 font-bold block mb-1">06 — Visualize</span>
+          <h4 class="text-sm font-bold text-white mb-1">BI Dashboarding</h4>
+          <p class="text-xs text-slate-400">Power BI, ggplot2, Streamlit & Plotly interactive executive reports.</p>
+        </div>
+
+        <!-- 07 Automate -->
+        <div class="p-5 rounded-xl border border-slate-800 bg-slate-900/70 hover:border-violet-500/40 transition-all">
+          <span class="text-xs font-mono text-violet-400 font-bold block mb-1">07 — Automate</span>
+          <h4 class="text-sm font-bold text-white mb-1">GenAI & Pipelines</h4>
+          <p class="text-xs text-slate-400">FastAPI endpoints, Redis caching & automated LLM insights.</p>
+        </div>
+
+        <!-- 08 Deliver -->
+        <div class="p-5 rounded-xl border border-slate-800 bg-slate-900/70 hover:border-violet-500/40 transition-all">
+          <span class="text-xs font-mono text-violet-400 font-bold block mb-1">08 — Deliver</span>
+          <h4 class="text-sm font-bold text-white mb-1">Business Impact</h4>
+          <p class="text-xs text-slate-400">Evidence-based decisions, cost reductions & executive storytelling.</p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================================= -->
+  <!-- 8. EDUCATION & CERTIFICATIONS -->
+  <!-- ========================================================================= -->
+  <section id="education" class="py-20 border-t border-slate-800/80 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+
+        <!-- Left: Education (BCA) -->
+        <div class="lg:col-span-4 space-y-4">
+          <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">Academic Foundation</span>
+          <h3 class="text-xl font-bold text-white">Education</h3>
+          
+          <div class="p-5 rounded-xl border border-slate-800 bg-slate-900/80 space-y-2">
+            <span class="text-xs font-mono text-cyan-400 font-semibold block">2023 – 2026</span>
+            <h4 class="text-base font-bold text-white">Bachelor of Computer Applications (BCA)</h4>
+            <p class="text-xs text-slate-300 font-medium">Software Engineering</p>
+            <p class="text-xs text-slate-400">RDG Women's College, Sant Gadge Baba Amravati University (SGBAU)</p>
+          </div>
+        </div>
+
+        <!-- Right: Certifications (8 Exact Clean Cards) -->
+        <div class="lg:col-span-8 space-y-4">
+          <span class="text-xs font-mono uppercase tracking-widest text-emerald-400 block">Verified Credentials</span>
+          <h3 class="text-xl font-bold text-white">Certifications & Industry Badges</h3>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            
+            <div class="p-3.5 rounded-lg border border-slate-800 bg-slate-900/60 flex items-center space-x-3">
+              <i data-lucide="award" class="w-5 h-5 text-cyan-400 flex-shrink-0"></i>
+              <div>
+                <h5 class="text-xs font-bold text-white">Data Analytics Essentials</h5>
+                <span class="text-[10px] text-slate-400 font-mono">Cisco</span>
+              </div>
+            </div>
+
+            <div class="p-3.5 rounded-lg border border-slate-800 bg-slate-900/60 flex items-center space-x-3">
+              <i data-lucide="award" class="w-5 h-5 text-cyan-400 flex-shrink-0"></i>
+              <div>
+                <h5 class="text-xs font-bold text-white">Python Essentials 1 & 2</h5>
+                <span class="text-[10px] text-slate-400 font-mono">Cisco</span>
+              </div>
+            </div>
+
+            <div class="p-3.5 rounded-lg border border-slate-800 bg-slate-900/60 flex items-center space-x-3">
+              <i data-lucide="award" class="w-5 h-5 text-brand-400 flex-shrink-0"></i>
+              <div>
+                <h5 class="text-xs font-bold text-white">AWS Solutions Architecture</h5>
+                <span class="text-[10px] text-slate-400 font-mono">Forage</span>
+              </div>
+            </div>
+
+            <div class="p-3.5 rounded-lg border border-slate-800 bg-slate-900/60 flex items-center space-x-3">
+              <i data-lucide="award" class="w-5 h-5 text-brand-400 flex-shrink-0"></i>
+              <div>
+                <h5 class="text-xs font-bold text-white">Generative AI Studio</h5>
+                <span class="text-[10px] text-slate-400 font-mono">Google Cloud</span>
+              </div>
+            </div>
+
+            <div class="p-3.5 rounded-lg border border-slate-800 bg-slate-900/60 flex items-center space-x-3">
+              <i data-lucide="award" class="w-5 h-5 text-emerald-400 flex-shrink-0"></i>
+              <div>
+                <h5 class="text-xs font-bold text-white">GenAI Data Analytics</h5>
+                <span class="text-[10px] text-slate-400 font-mono">TCS</span>
+              </div>
+            </div>
+
+            <div class="p-3.5 rounded-lg border border-slate-800 bg-slate-900/60 flex items-center space-x-3">
+              <i data-lucide="award" class="w-5 h-5 text-emerald-400 flex-shrink-0"></i>
+              <div>
+                <h5 class="text-xs font-bold text-white">Prompt Engineering</h5>
+                <span class="text-[10px] text-slate-400 font-mono">Microsoft</span>
+              </div>
+            </div>
+
+            <div class="p-3.5 rounded-lg border border-slate-800 bg-slate-900/60 flex items-center space-x-3">
+              <i data-lucide="award" class="w-5 h-5 text-violet-400 flex-shrink-0"></i>
+              <div>
+                <h5 class="text-xs font-bold text-white">Software Testing & QA</h5>
+                <span class="text-[10px] text-slate-400 font-mono">JPMorgan Chase / Forage</span>
+              </div>
+            </div>
+
+            <div class="p-3.5 rounded-lg border border-slate-800 bg-slate-900/60 flex items-center space-x-3">
+              <i data-lucide="award" class="w-5 h-5 text-violet-400 flex-shrink-0"></i>
+              <div>
+                <h5 class="text-xs font-bold text-white">Data Science with R</h5>
+                <span class="text-[10px] text-slate-400 font-mono">YuvaIntern</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================================= -->
+  <!-- 9. PROOF OF WORK / GITHUB SECTION -->
+  <!-- ========================================================================= -->
+  <section id="proof-of-work" class="py-20 border-t border-slate-800/80 bg-slate-900/30 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+        <div>
+          <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block mb-2">Open Source & Activity</span>
+          <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight">Proof of Work (GitHub)</h2>
+        </div>
+        <a href="https://github.com/kalyaninemadework-pixel" target="_blank" class="mt-4 md:mt-0 inline-flex items-center space-x-2 text-xs font-mono text-cyan-400 hover:text-cyan-300">
+          <span>Explore All 10+ Repositories</span>
+          <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+
+      <!-- Real Repositories Cards Strip -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        
+        <a href="https://github.com/kalyaninemadework-pixel/FinAgent-Hackathon" target="_blank" class="p-5 rounded-xl border border-slate-800 bg-slate-900/80 hover:border-cyan-500/50 transition-all group">
+          <div class="flex items-center justify-between text-xs text-slate-400 font-mono mb-2">
+            <span class="text-cyan-400 font-semibold">Python • FastAPI • GenAI</span>
+            <i data-lucide="external-link" class="w-3.5 h-3.5 group-hover:text-white"></i>
+          </div>
+          <h4 class="text-sm font-bold text-white group-hover:text-cyan-400 transition-colors mb-1">FinAgent-Hackathon</h4>
+          <p class="text-xs text-slate-400">Autonomous AI financial analyst with real-time market ingestion & thesis generation.</p>
+        </a>
+
+        <a href="https://github.com/kalyaninemadework-pixel/titanic-r-data-analysis" target="_blank" class="p-5 rounded-xl border border-slate-800 bg-slate-900/80 hover:border-brand-500/50 transition-all group">
+          <div class="flex items-center justify-between text-xs text-slate-400 font-mono mb-2">
+            <span class="text-brand-400 font-semibold">R • ggplot2 • caret</span>
+            <i data-lucide="external-link" class="w-3.5 h-3.5 group-hover:text-white"></i>
+          </div>
+          <h4 class="text-sm font-bold text-white group-hover:text-brand-400 transition-colors mb-1">titanic-r-data-analysis</h4>
+          <p class="text-xs text-slate-400">4-week full R lifecycle: imputation, outlier capping, 8 charts & 81.46% Logistic Regression model.</p>
+        </a>
+
+        <a href="https://github.com/kalyaninemadework-pixel/ecommerce-genai-insights" target="_blank" class="p-5 rounded-xl border border-slate-800 bg-slate-900/80 hover:border-emerald-500/50 transition-all group">
+          <div class="flex items-center justify-between text-xs text-slate-400 font-mono mb-2">
+            <span class="text-emerald-400 font-semibold">ETL • LLM • SQLite</span>
+            <i data-lucide="external-link" class="w-3.5 h-3.5 group-hover:text-white"></i>
+          </div>
+          <h4 class="text-sm font-bold text-white group-hover:text-emerald-400 transition-colors mb-1">ecommerce-genai-insights</h4>
+          <p class="text-xs text-slate-400">Automated 10k+ daily transactions pipeline with GenAI customer feedback categorization.</p>
+        </a>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================================= -->
+  <!-- 10. RESUME DOWNLOAD SECTION -->
+  <!-- ========================================================================= -->
+  <section class="py-16 border-t border-slate-800/80 bg-gradient-to-b from-slate-900/60 to-darkbg-900 relative">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
+      
+      <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-cyan-950/60 border border-cyan-800/50 text-cyan-400 text-xs font-mono">
+        <i data-lucide="file-check" class="w-3.5 h-3.5"></i>
+        <span>100% ATS-Compliant Career Profile</span>
+      </div>
+
+      <h2 class="text-3xl font-extrabold text-white tracking-tight">Want the full story?</h2>
+      <p class="text-sm sm:text-base text-slate-300 max-w-xl mx-auto">
+        Download my complete resume containing detailed project metrics, technical stack, and verified internship deliverables.
+      </p>
+
+      <div class="flex flex-wrap items-center justify-center gap-4 pt-2">
+        <button onclick="openResumeModal()" class="inline-flex items-center space-x-2 px-6 py-3.5 rounded-lg bg-gradient-to-r from-brand-700 to-cyan-600 hover:from-brand-600 hover:to-cyan-500 text-white font-bold text-sm shadow-lg shadow-cyan-500/20 transition-all">
+          <i data-lucide="eye" class="w-4 h-4"></i>
+          <span>View Full Resume (Online)</span>
+        </button>
+        <a href="Kalyani_Nemade_Resume.docx" download class="inline-flex items-center space-x-2 px-5 py-3.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 text-sm font-semibold transition-all">
+          <i data-lucide="download" class="w-4 h-4 text-emerald-400"></i>
+          <span>Download (.docx)</span>
+        </a>
+        <a href="https://linkedin.com/in/kalyani-nemade-work" target="_blank" class="inline-flex items-center space-x-2 px-5 py-3.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 text-sm font-semibold transition-all">
+          <i data-lucide="linkedin" class="w-4 h-4 text-cyan-400"></i>
+          <span>View LinkedIn</span>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================================= -->
+  <!-- 11. CONTACT SECTION -->
+  <!-- ========================================================================= -->
+  <section id="contact" class="py-20 border-t border-slate-800/80 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+
+        <!-- Left: Contact Details -->
+        <div class="lg:col-span-5 space-y-6">
+          <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">Get in Touch</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
+            Let's Build Something With Data.
+          </h2>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Whether you're hiring for a data analytics role, building a data-driven product, or looking for an analytical solution, I'd be happy to connect.
+          </p>
+
+          <div class="space-y-3 pt-2">
+            <!-- Email Item with Copy Button -->
+            <div class="flex items-center justify-between p-3.5 rounded-lg bg-slate-900/80 border border-slate-800 text-xs">
+              <div class="flex items-center space-x-3 text-slate-300">
+                <i data-lucide="mail" class="w-4 h-4 text-emerald-400 flex-shrink-0"></i>
+                <span class="font-mono">kalyani.nemade.work@gmail.com</span>
+              </div>
+              <button onclick="copyEmail()" class="text-cyan-400 hover:text-cyan-300 font-mono text-[11px] px-2 py-1 rounded bg-slate-800">Copy</button>
+            </div>
+
+            <!-- LinkedIn -->
+            <a href="https://linkedin.com/in/kalyani-nemade-work" target="_blank" class="flex items-center space-x-3 p-3.5 rounded-lg bg-slate-900/80 border border-slate-800 hover:border-cyan-500/40 text-xs text-slate-300 transition-colors">
+              <i data-lucide="linkedin" class="w-4 h-4 text-cyan-400 flex-shrink-0"></i>
+              <span class="font-mono">linkedin.com/in/kalyani-nemade-work</span>
+            </a>
+
+            <!-- GitHub -->
+            <a href="https://github.com/kalyaninemadework-pixel" target="_blank" class="flex items-center space-x-3 p-3.5 rounded-lg bg-slate-900/80 border border-slate-800 hover:border-cyan-500/40 text-xs text-slate-300 transition-colors">
+              <i data-lucide="github" class="w-4 h-4 text-slate-200 flex-shrink-0"></i>
+              <span class="font-mono">github.com/kalyaninemadework-pixel</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Clean Contact Form -->
+        <div class="lg:col-span-7">
+          <form onsubmit="handleFormSubmit(event)" class="bg-slate-900/90 border border-slate-800 p-6 sm:p-8 rounded-2xl space-y-4 shadow-xl">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-mono text-slate-400 mb-1">Your Name</label>
+                <input type="text" required placeholder="Jane Doe" class="w-full px-3.5 py-2.5 rounded-lg bg-slate-950 border border-slate-800 focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500 text-sm text-white outline-none transition-all">
+              </div>
+              <div>
+                <label class="block text-xs font-mono text-slate-400 mb-1">Your Email</label>
+                <input type="email" required placeholder="jane@company.com" class="w-full px-3.5 py-2.5 rounded-lg bg-slate-950 border border-slate-800 focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500 text-sm text-white outline-none transition-all">
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-mono text-slate-400 mb-1">Subject / Opportunity</label>
+              <input type="text" required placeholder="Data Analyst Opportunity / Project Collaboration" class="w-full px-3.5 py-2.5 rounded-lg bg-slate-950 border border-slate-800 focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500 text-sm text-white outline-none transition-all">
+            </div>
+
+            <div>
+              <label class="block text-xs font-mono text-slate-400 mb-1">Message</label>
+              <textarea rows="4" required placeholder="Hello Kalyani, we would like to discuss..." class="w-full px-3.5 py-2.5 rounded-lg bg-slate-950 border border-slate-800 focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500 text-sm text-white outline-none transition-all resize-none"></textarea>
+            </div>
+
+            <button type="submit" class="w-full py-3 rounded-lg bg-gradient-to-r from-brand-700 to-cyan-600 hover:from-brand-600 hover:to-cyan-500 text-white font-bold text-sm shadow-md transition-all">
+              Send Message
+            </button>
+            <div id="form-toast" class="hidden text-xs font-mono text-emerald-400 text-center pt-1">
+              ✓ Message received! I will respond within 24 hours.
+            </div>
+          </form>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================================= -->
+  <!-- 12. FOOTER -->
+  <!-- ========================================================================= -->
+  <footer class="py-10 border-t border-slate-800/80 bg-darkbg-900 text-xs text-slate-400 font-mono">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+      <div>
+        <span class="font-bold text-white">Kalyani Gajanan Nemade</span>
+        <p class="text-[11px] text-slate-400">Data Analyst | Python • SQL • R • ETL • Power BI • GenAI | Pune, Maharashtra, India</p>
+      </div>
+
+      <div class="flex items-center space-x-4 text-slate-400">
+        <a href="https://linkedin.com/in/kalyani-nemade-work" target="_blank" class="hover:text-cyan-400">LinkedIn</a>
+        <span>•</span>
+        <a href="https://github.com/kalyaninemadework-pixel" target="_blank" class="hover:text-cyan-400">GitHub</a>
+        <span>•</span>
+        <a href="mailto:kalyani.nemade.work@gmail.com" class="hover:text-cyan-400">Email</a>
+      </div>
+
+      <div class="text-[11px] text-slate-400">
+        Copyright © 2026 Kalyani Gajanan Nemade. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================= -->
+  <!-- JAVASCRIPT: THEME TOGGLE, CHART, FILTERS, FORM -->
+  <!-- ========================================================================= -->
+  <script>
+    // Initialize Lucide Icons
+    lucide.createIcons();
+
+    // Theme Toggle Logic
+    const themeToggleBtn = document.getElementById('theme-toggle');
+    const themeSun = document.getElementById('theme-sun');
+    const themeMoon = document.getElementById('theme-moon');
+
+    if (localStorage.theme === 'light' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: light)').matches)) {
+      document.documentElement.classList.remove('dark');
+      document.documentElement.classList.add('light');
+      themeSun.classList.remove('hidden');
+      themeMoon.classList.add('hidden');
+    } else {
+      document.documentElement.classList.add('dark');
+      document.documentElement.classList.remove('light');
+      themeSun.classList.add('hidden');
+      themeMoon.classList.remove('hidden');
+    }
+
+    themeToggleBtn.addEventListener('click', () => {
+      if (document.documentElement.classList.contains('dark')) {
+        document.documentElement.classList.remove('dark');
+        document.documentElement.classList.add('light');
+        localStorage.setItem('theme', 'light');
+        themeSun.classList.remove('hidden');
+        themeMoon.classList.add('hidden');
+      } else {
+        document.documentElement.classList.add('dark');
+        document.documentElement.classList.remove('light');
+        localStorage.setItem('theme', 'dark');
+        themeSun.classList.add('hidden');
+        themeMoon.classList.remove('hidden');
+      }
+    });
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Interactive Project Filtering
+    function filterProjects(tag) {
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        if (btn.getAttribute('data-filter') === tag) {
+          btn.classList.add('bg-cyan-600', 'text-white');
+          btn.classList.remove('bg-slate-800', 'text-slate-300');
+        } else {
+          btn.classList.remove('bg-cyan-600', 'text-white');
+          btn.classList.add('bg-slate-800', 'text-slate-300');
+        }
+      });
+
+      const cards = document.querySelectorAll('.project-card');
+      cards.forEach(card => {
+        const cardTags = card.getAttribute('data-tags') || '';
+        if (tag === 'all' || cardTags.includes(tag)) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    // Copy Email Toast
+    function copyEmail() {
+      navigator.clipboard.writeText('kalyani.nemade.work@gmail.com');
+      alert('Email copied to clipboard: kalyani.nemade.work@gmail.com');
+    }
+
+    // Contact Form Demo Handler
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      const toast = document.getElementById('form-toast');
+      toast.classList.remove('hidden');
+      setTimeout(() => {
+        e.target.reset();
+      }, 1000);
+    }
+
+    // Initialize Hero Real-Time Sparkline Chart
+    window.addEventListener('DOMContentLoaded', () => {
+      const ctx = document.getElementById('heroChart').getContext('2d');
+      new Chart(ctx, {
+        type: 'line',
+        data: {
+          labels: ['T-6', 'T-5', 'T-4', 'T-3', 'T-2', 'T-1', 'Now'],
+          datasets: [{
+            label: 'Velocity',
+            data: [42, 58, 65, 78, 85, 94, 108],
+            borderColor: '#06b6d4',
+            backgroundColor: 'rgba(6, 182, 212, 0.12)',
+            borderWidth: 2,
+            tension: 0.35,
+            fill: true,
+            pointRadius: 3,
+            pointBackgroundColor: '#06b6d4'
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: false } },
+          scales: {
+            x: { display: false },
+            y: { display: false }
+          }
+        }
+      });
+    });
+  </script>
+
+  <!-- ========================================================================= -->
+  <!-- RESUME VIEWER MODAL (MATCHING EXACT 1-TO-1 PDF RESUME) -->
+  <!-- ========================================================================= -->
+  <div id="resume-modal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-3 sm:p-6 overflow-y-auto">
+    <div class="bg-slate-900 border border-slate-700 rounded-2xl max-w-4xl w-full max-h-[90vh] flex flex-col shadow-2xl overflow-hidden">
+      
+      <!-- Modal Header -->
+      <div class="flex items-center justify-between px-6 py-4 border-b border-slate-800 bg-slate-950/80">
+        <div class="flex items-center space-x-3">
+          <div class="w-8 h-8 rounded-lg bg-cyan-500/20 text-cyan-400 flex items-center justify-center font-bold font-mono text-sm">
+            KN
+          </div>
+          <div>
+            <h3 class="text-sm font-bold text-white">Kalyani Gajanan Nemade — Verified Resume</h3>
+            <span class="text-[11px] text-emerald-400 font-mono">100% ATS Optimized • 1-Page Layout</span>
+          </div>
+        </div>
+        
+        <div class="flex items-center space-x-2">
+          <a href="Kalyani_Nemade_Resume.docx" download class="inline-flex items-center space-x-1.5 px-3 py-1.5 rounded-lg bg-cyan-600 hover:bg-cyan-500 text-white text-xs font-semibold">
+            <i data-lucide="download" class="w-3.5 h-3.5"></i>
+            <span>Download</span>
+          </a>
+          <button onclick="closeResumeModal()" class="p-1.5 text-slate-400 hover:text-white hover:bg-slate-800 rounded-lg">
+            <i data-lucide="x" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Modal Body / Exact Resume Document Sheet -->
+      <div class="p-6 sm:p-10 overflow-y-auto bg-slate-950 font-sans text-slate-200 text-xs sm:text-[13px] leading-relaxed space-y-6">
+        
+        <!-- Document Header -->
+        <div class="text-center pb-4 border-b border-slate-800 space-y-1">
+          <h1 class="text-xl sm:text-2xl font-bold text-white tracking-wide">KALYANI GAJANAN NEMADE</h1>
+          <p class="text-xs font-semibold text-cyan-400 font-mono">Data Analyst | Python • SQL • R • ETL Pipelines • Power BI • GenAI</p>
+          <p class="text-[11px] text-slate-400">
+            Pune, Maharashtra, India • +91-9021654318 • kalyani.nemade.work@gmail.com • <a href="https://linkedin.com/in/kalyani-nemade-work" target="_blank" class="text-cyan-400 underline">LinkedIn</a> • <a href="https://github.com/kalyaninemadework-pixel" target="_blank" class="text-cyan-400 underline">GitHub</a>
+          </p>
+        </div>
+
+        <!-- Summary -->
+        <div>
+          <h2 class="text-xs font-bold text-cyan-400 font-mono uppercase tracking-wider mb-1.5 pb-1 border-b border-slate-800">Professional Summary</h2>
+          <p class="text-slate-300">
+            Analytical Data Analyst with hands-on experience across four internships and 10+ GitHub repositories spanning Python, SQL, R, and Power BI. Builds end-to-end automated ETL pipelines, runs statistical hypothesis testing and predictive modeling (Logistic Regression), and ships interactive executive dashboards (Power BI, Streamlit). Track record of turning large-scale financial and enterprise datasets into actionable business insight, including a 40%+ reduction in manual data validation effort.
+          </p>
+        </div>
+
+        <!-- Skills -->
+        <div>
+          <h2 class="text-xs font-bold text-cyan-400 font-mono uppercase tracking-wider mb-2 pb-1 border-b border-slate-800">Core Skills</h2>
+          <div class="space-y-1 text-slate-300">
+            <p><strong class="text-white">• Programming & Query:</strong> Python (Pandas, NumPy, Matplotlib, Seaborn), SQL, R (ggplot2, dplyr, caret, pROC), Bash</p>
+            <p><strong class="text-white">• Data Analysis & Statistics:</strong> EDA, Hypothesis Testing, Logistic Regression, Decision Trees, IQR Outlier Treatment, Data Normalization</p>
+            <p><strong class="text-white">• BI & Dashboarding:</strong> Power BI, Tableau, Streamlit, Plotly, Interactive KPI Dashboards, Executive Reporting, Data Storytelling</p>
+            <p><strong class="text-white">• Data Engineering & ETL:</strong> Automated ETL Pipelines, Data Preprocessing, Data Modeling, Workflow Automation, AsyncIO</p>
+            <p><strong class="text-white">• Databases & Cloud:</strong> PostgreSQL, MySQL, SQLite, Redis, AWS (S3, EC2), Docker, Git/GitHub, REST APIs, LLM/GenAI Integration</p>
+          </div>
+        </div>
+
+        <!-- Experience -->
+        <div>
+          <h2 class="text-xs font-bold text-cyan-400 font-mono uppercase tracking-wider mb-2.5 pb-1 border-b border-slate-800">Professional Experience</h2>
+          
+          <div class="space-y-4">
+            <div>
+              <div class="flex justify-between font-semibold text-white">
+                <span>Data Analysis Intern | <span class="text-cyan-400">Cognifyz IT Solutions Pvt. Ltd.</span></span>
+                <span class="text-slate-400 font-mono text-xs">Aug 2026 – Present</span>
+              </div>
+              <ul class="list-disc list-inside text-slate-300 text-xs mt-1 space-y-1">
+                <li>Developed Python data-processing scripts (Pandas, NumPy) to clean, normalize, and manipulate complex enterprise datasets.</li>
+                <li>Conducted exploratory data analysis (EDA) to detect feature correlations, handle outliers, and engineer high-impact features.</li>
+                <li>Created data visualizations and summary reports translating raw data into actionable decision-making metrics.</li>
+              </ul>
+            </div>
+
+            <div>
+              <div class="flex justify-between font-semibold text-white">
+                <span>Data Analyst Intern | <span class="text-cyan-400">Unified Mentor Pvt. Ltd.</span></span>
+                <span class="text-slate-400 font-mono text-xs">Jul 2026 – Present</span>
+              </div>
+              <ul class="list-disc list-inside text-slate-300 text-xs mt-1 space-y-1">
+                <li>Reduced manual data validation effort by 40%+ by architecting automated data-cleaning workflows using Python (Pandas) and SQL.</li>
+                <li>Surfaced critical business trends by executing optimized SQL aggregation queries using multi-table JOINs, GROUP BY, and window functions.</li>
+                <li>Designed interactive Power BI and Streamlit dashboards visualizing revenue, customer churn, and operational performance KPIs.</li>
+              </ul>
+            </div>
+
+            <div>
+              <div class="flex justify-between font-semibold text-white">
+                <span>Virtual R Data Analyst Intern | <span class="text-cyan-400">YuvaIntern (NSDC-affiliated)</span></span>
+                <span class="text-slate-400 font-mono text-xs">Jul 2026 – Aug 2026</span>
+              </div>
+              <ul class="list-disc list-inside text-slate-300 text-xs mt-1 space-y-1">
+                <li>Completed an intensive 4-week end-to-end data analytics lifecycle on the Titanic dataset (891 records) using R.</li>
+                <li>Performed demographic-grouped median imputation, 99th-percentile IQR outlier capping, and generated 8+ ggplot2 visual charts.</li>
+                <li>Conducted 4 statistical hypothesis tests and built a Logistic Regression model achieving 81.46% accuracy and 0.8721 AUC-ROC.</li>
+              </ul>
+            </div>
+
+            <div>
+              <div class="flex justify-between font-semibold text-white">
+                <span>Python Development Trainee | <span class="text-cyan-400">iBase Electrosoft</span></span>
+                <span class="text-slate-400 font-mono text-xs">Jun 2025 – Jul 2025</span>
+              </div>
+              <ul class="list-disc list-inside text-slate-300 text-xs mt-1 space-y-1">
+                <li>Supported PostgreSQL schema review, normalization, and query optimization to reduce transaction anomalies.</li>
+                <li>Engineered FastAPI data-ingestion endpoints and implemented AsyncIO concurrent processing to improve API response latency.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Upcoming Internship -->
+        <div>
+          <h2 class="text-xs font-bold text-amber-400 font-mono uppercase tracking-wider mb-2 pb-1 border-b border-slate-800">Upcoming Internship (Confirmed)</h2>
+          <div>
+            <div class="flex justify-between font-semibold text-white">
+              <span>Incoming Data Analyst Intern | <span class="text-amber-400">Bluestock Fintech (Startup India Registered)</span></span>
+              <span class="text-slate-400 font-mono text-xs">Sep 2026 – Oct 2026</span>
+            </div>
+            <ul class="list-disc list-inside text-slate-300 text-xs mt-1 space-y-1">
+              <li>Confirmed offer for a FinTech analytics role covering trading transaction data, user conversion funnels, and core business KPIs (CAC, retention).</li>
+              <li>Scope includes writing optimized SQL queries and partnering with cross-functional leadership on data-backed product strategy.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Projects -->
+        <div>
+          <h2 class="text-xs font-bold text-cyan-400 font-mono uppercase tracking-wider mb-2 pb-1 border-b border-slate-800">Key Projects</h2>
+          <div class="space-y-3">
+            <div>
+              <div class="flex justify-between font-semibold text-white">
+                <span>FinAgent AI — Autonomous Financial Analyst <span class="text-slate-400 font-normal">| Python, FastAPI, GenAI, Streamlit</span></span>
+                <a href="https://github.com/kalyaninemadework-pixel/FinAgent-Hackathon" target="_blank" class="text-cyan-400 font-mono text-xs underline">GitHub: FinAgent-Hackathon</a>
+              </div>
+              <ul class="list-disc list-inside text-slate-300 text-xs mt-0.5 space-y-0.5">
+                <li>Built an autonomous GenAI financial-analysis engine pulling real-time market data to generate investment theses with 92% accuracy.</li>
+                <li>Scaled FastAPI backend with Redis caching to handle 50+ concurrent requests; presented live prototype to 500+ attendees.</li>
+              </ul>
+            </div>
+
+            <div>
+              <div class="flex justify-between font-semibold text-white">
+                <span>Titanic Dataset: End-to-End R Data Analysis & Modeling <span class="text-slate-400 font-normal">| R, ggplot2, caret, pROC, Stats</span></span>
+                <a href="https://github.com/kalyaninemadework-pixel/titanic-r-data-analysis" target="_blank" class="text-cyan-400 font-mono text-xs underline">GitHub: titanic-r-data-analysis</a>
+              </div>
+              <ul class="list-disc list-inside text-slate-300 text-xs mt-0.5 space-y-0.5">
+                <li>Engineered a full R analytics pipeline: median-grouped imputation, outlier capping, 8 ggplot2 charts, and 4 hypothesis tests.</li>
+                <li>Trained a Logistic Regression model achieving 81.46% test accuracy and 0.8721 AUC; identified gender (r = -0.54) as the primary predictor.</li>
+              </ul>
+            </div>
+
+            <div>
+              <div class="flex justify-between font-semibold text-white">
+                <span>Universal E-Commerce GenAI Pipeline <span class="text-slate-400 font-normal">| Python, FastAPI, ETL, LLM, SQLite</span></span>
+                <a href="https://github.com/kalyaninemadework-pixel/ecommerce-genai-insights" target="_blank" class="text-cyan-400 font-mono text-xs underline">GitHub: ecommerce-genai-insights</a>
+              </div>
+              <ul class="list-disc list-inside text-slate-300 text-xs mt-0.5 space-y-0.5">
+                <li>Automated extraction and processing of 10,000+ daily transactions with 98% data integrity via a scalable Python ETL pipeline.</li>
+                <li>Integrated LLM/GenAI to categorize and tag customer-feedback defects, cutting manual analysis overhead by 80%.</li>
+              </ul>
+            </div>
+
+            <div>
+              <div class="flex justify-between font-semibold text-white">
+                <span>Real-Time E-Commerce Analytics Dashboard <span class="text-slate-400 font-normal">| Python, Pandas, Power BI, Streamlit</span></span>
+                <a href="https://github.com/kalyaninemadework-pixel/ecommerce-analytics-dashboard" target="_blank" class="text-cyan-400 font-mono text-xs underline">GitHub: ecommerce-analytics-dashboard</a>
+              </div>
+              <ul class="list-disc list-inside text-slate-300 text-xs mt-0.5 space-y-0.5">
+                <li>Designed an ETL pipeline reducing data-ingestion latency by 65% across 50,000+ transactional records.</li>
+                <li>Built an interactive dashboard visualizing revenue velocity, customer churn cohorts, and product category trends.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education -->
+        <div>
+          <h2 class="text-xs font-bold text-cyan-400 font-mono uppercase tracking-wider mb-1.5 pb-1 border-b border-slate-800">Education</h2>
+          <div class="flex justify-between text-white font-semibold">
+            <span>Bachelor of Computer Applications (BCA), Software Engineering</span>
+            <span class="text-slate-400 font-mono text-xs">2023 – 2026</span>
+          </div>
+          <p class="text-slate-300 text-xs">RDG Women's College, Sant Gadge Baba Amravati University (SGBAU)</p>
+        </div>
+
+        <!-- Certifications -->
+        <div>
+          <h2 class="text-xs font-bold text-cyan-400 font-mono uppercase tracking-wider mb-1.5 pb-1 border-b border-slate-800">Certifications</h2>
+          <p class="text-slate-300 text-xs">
+            Data Analytics Essentials (Cisco) • Python Essentials 1 & 2 (Cisco) • AWS Solutions Architecture (Forage) • Generative AI Studio (Google Cloud) • GenAI Data Analytics (TCS) • Prompt Engineering (Microsoft) • Software Testing & QA (JPMorgan Chase, Forage) • Data Science with R (YuvaIntern)
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    function openResumeModal() {
+      document.getElementById('resume-modal').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeResumeModal() {
+      document.getElementById('resume-modal').classList.add('hidden');
+      document.body.style.overflow = 'auto';
+    }
+    document.getElementById('resume-modal').addEventListener('click', (e) => {
+      if (e.target.id === 'resume-modal') closeResumeModal();
+    });
+  </script>
 </body>
 </html>
